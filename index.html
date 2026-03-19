@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 25.8.1.1 (Windows)"/>
+	<meta name="created" content="2026-03-19T17:56:15.719279300"/>
+	<meta name="changed" content="2026-03-19T17:57:27.574186000"/>
+	<style type="text/css">
+		@page { size: 21cm 29.7cm; margin: 2cm }
+		p { line-height: 115%; margin-bottom: 0.25cm; background: transparent }
+	</style>
+</head>
+<body lang="ca-ES" link="#000080" vlink="#800000" dir="ltr"><p style="margin-bottom: 0cm; line-height: 100%">
+&lt;!DOCTYPE html&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">&lt;html lang=&quot;ca&quot;&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">&lt;head&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    &lt;meta
+charset=&quot;UTF-8&quot;&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    &lt;meta
+name=&quot;viewport&quot; content=&quot;width=device-width,
+initial-scale=1.0&quot;&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    &lt;title&gt;Repte
+de Zeros Express ⚡&lt;/title&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    &lt;style&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        body {
+font-family: 'Segoe UI', sans-serif; display: flex; justify-content:
+center; align-items: center; min-height: 100vh; margin: 0;
+background: #2c3e50; color: white; }</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        .card {
+background: #fff; color: #333; padding: 2rem; border-radius: 20px;
+box-shadow: 0 15px 35px rgba(0,0,0,0.3); width: 90%; max-width:
+450px; text-align: center; position: relative; }</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        .stats {
+display: flex; justify-content: space-around; margin-bottom: 20px;
+font-weight: bold; font-size: 1.2rem; }</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        .score {
+color: #27ae60; }</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        .timer {
+color: #e74c3c; }</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        .problem {
+font-size: 3rem; margin: 20px 0; color: #2c3e50; }</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        input {
+font-size: 2rem; width: 80%; padding: 10px; border: 3px solid #eee;
+border-radius: 12px; text-align: center; margin-bottom: 15px; }</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        input:focus
+{ border-color: #3498db; outline: none; }</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        .btn-check {
+background: #3498db; color: white; border: none; padding: 15px 30px;
+font-size: 1.2rem; border-radius: 10px; cursor: pointer; width: 100%;
+transition: 0.2s; }</p>
+<p style="margin-bottom: 0cm; line-height: 100%">       
+.btn-check:hover { background: #2980b9; transform: scale(1.02); }</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        #feedback {
+margin-top: 15px; font-weight: bold; min-height: 25px; }</p>
+<p style="margin-bottom: 0cm; line-height: 100%">       
+.progress-bar { height: 5px; background: #eee; width: 100%;
+margin-top: 20px; border-radius: 10px; overflow: hidden; }</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        #progress {
+height: 100%; background: #e74c3c; width: 100%; transition: width
+0.1s linear; }</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    &lt;/style&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">&lt;/head&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">&lt;body&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%"><br/>
+
+</p>
+<p style="margin-bottom: 0cm; line-height: 100%">&lt;div
+class=&quot;card&quot;&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    &lt;div
+class=&quot;stats&quot;&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        &lt;div
+class=&quot;score&quot;&gt;Punts: &lt;span id=&quot;points&quot;&gt;0&lt;/span&gt;&lt;/div&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        &lt;div
+class=&quot;timer&quot;&gt;Temps: &lt;span
+id=&quot;seconds&quot;&gt;10&lt;/span&gt;s&lt;/div&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    &lt;/div&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    
+</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    &lt;div
+class=&quot;progress-bar&quot;&gt;&lt;div id=&quot;progress&quot;&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%"><br/>
+
+</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    &lt;div
+class=&quot;problem&quot; id=&quot;problem-text&quot;&gt;-- x
+--&lt;/div&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    
+</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    &lt;input
+type=&quot;number&quot; id=&quot;user-answer&quot; placeholder=&quot;?&quot;
+autocomplete=&quot;off&quot;&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    &lt;button
+class=&quot;btn-check&quot; onclick=&quot;checkAnswer()&quot;&gt;Envia!&lt;/button&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%"><br/>
+
+</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    &lt;div
+id=&quot;feedback&quot;&gt;&lt;/div&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">&lt;/div&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%"><br/>
+
+</p>
+<p style="margin-bottom: 0cm; line-height: 100%">&lt;script&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    let points = 0;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    let timeLeft =
+10;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    let
+timerInterval;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    let
+currentCorrect = 0;</p>
+<p style="margin-bottom: 0cm; line-height: 100%"><br/>
+
+</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    function
+startTimer() {</p>
+<p style="margin-bottom: 0cm; line-height: 100%">       
+clearInterval(timerInterval);</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        timeLeft =
+10;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">       
+updateTimerDisplay();</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        
+</p>
+<p style="margin-bottom: 0cm; line-height: 100%">       
+timerInterval = setInterval(() =&gt; {</p>
+<p style="margin-bottom: 0cm; line-height: 100%">            timeLeft
+-= 0.1;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">           
+updateTimerDisplay();</p>
+<p style="margin-bottom: 0cm; line-height: 100%">            
+</p>
+<p style="margin-bottom: 0cm; line-height: 100%">            if
+(timeLeft &lt;= 0) {</p>
+<p style="margin-bottom: 0cm; line-height: 100%">               
+clearInterval(timerInterval);</p>
+<p style="margin-bottom: 0cm; line-height: 100%">               
+gameOver();</p>
+<p style="margin-bottom: 0cm; line-height: 100%">            }</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        }, 100);</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    }</p>
+<p style="margin-bottom: 0cm; line-height: 100%"><br/>
+
+</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    function
+updateTimerDisplay() {</p>
+<p style="margin-bottom: 0cm; line-height: 100%">       
+document.getElementById('seconds').innerText = Math.max(0,
+Math.ceil(timeLeft));</p>
+<p style="margin-bottom: 0cm; line-height: 100%">       
+document.getElementById('progress').style.width = (timeLeft * 10) +
+&quot;%&quot;;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    }</p>
+<p style="margin-bottom: 0cm; line-height: 100%"><br/>
+
+</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    function
+generateProblem() {</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        const base =
+Math.floor(Math.random() * 50) + 2;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        const
+multipliers = [10, 100, 1000, 20, 30, 200, 500];</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        const mult =
+multipliers[Math.floor(Math.random() * multipliers.length)];</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        
+</p>
+<p style="margin-bottom: 0cm; line-height: 100%">       
+currentCorrect = base * mult;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">       
+document.getElementById('problem-text').innerText = `${base} x
+${mult}`;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">       
+document.getElementById('user-answer').value = '';</p>
+<p style="margin-bottom: 0cm; line-height: 100%">       
+document.getElementById('user-answer').focus();</p>
+<p style="margin-bottom: 0cm; line-height: 100%">       
+document.getElementById('feedback').innerText = '';</p>
+<p style="margin-bottom: 0cm; line-height: 100%">       
+startTimer();</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    }</p>
+<p style="margin-bottom: 0cm; line-height: 100%"><br/>
+
+</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    function
+checkAnswer() {</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        const
+userVal = parseInt(document.getElementById('user-answer').value);</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        const
+feedback = document.getElementById('feedback');</p>
+<p style="margin-bottom: 0cm; line-height: 100%"><br/>
+
+</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        if (userVal
+=== currentCorrect) {</p>
+<p style="margin-bottom: 0cm; line-height: 100%">            points
++= 10;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">           
+document.getElementById('points').innerText = points;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">           
+feedback.innerHTML = &quot;✅ Molt bé!&quot;;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">           
+feedback.style.color = &quot;#27ae60&quot;;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">           
+setTimeout(generateProblem, 600);</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        } else {</p>
+<p style="margin-bottom: 0cm; line-height: 100%">           
+feedback.innerHTML = &quot;❌ Oh no! Torna a provar.&quot;;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">           
+feedback.style.color = &quot;#e74c3c&quot;;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">            points =
+Math.max(0, points - 5);</p>
+<p style="margin-bottom: 0cm; line-height: 100%">           
+document.getElementById('points').innerText = points;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        }</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    }</p>
+<p style="margin-bottom: 0cm; line-height: 100%"><br/>
+
+</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    function
+gameOver() {</p>
+<p style="margin-bottom: 0cm; line-height: 100%">       
+document.getElementById('feedback').innerHTML = &quot;⏰ S'ha acabat
+el temps!&quot;;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">       
+document.getElementById('feedback').style.color = &quot;#e74c3c&quot;;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">       
+setTimeout(generateProblem, 2000);</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    }</p>
+<p style="margin-bottom: 0cm; line-height: 100%"><br/>
+
+</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    // Controls de
+teclat</p>
+<p style="margin-bottom: 0cm; line-height: 100%">   
+document.getElementById('user-answer').addEventListener('keypress',
+(e) =&gt; {</p>
+<p style="margin-bottom: 0cm; line-height: 100%">        if (e.key
+=== 'Enter') checkAnswer();</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    });</p>
+<p style="margin-bottom: 0cm; line-height: 100%"><br/>
+
+</p>
+<p style="margin-bottom: 0cm; line-height: 100%">    // Iniciar joc</p>
+<p style="margin-bottom: 0cm; line-height: 100%">   
+generateProblem();</p>
+<p style="margin-bottom: 0cm; line-height: 100%">&lt;/script&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%"><br/>
+
+</p>
+<p style="margin-bottom: 0cm; line-height: 100%">&lt;/body&gt;</p>
+<p style="margin-bottom: 0cm; line-height: 100%">&lt;/html&gt;</p>
+</body>
+</html>
